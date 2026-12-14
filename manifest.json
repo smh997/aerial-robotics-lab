@@ -1,0 +1,10 @@
+{
+  "name": "Aerial Robotics Lab",
+  "short_name": "AR Lab",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#10161f",
+  "description": "Interactive 90-day aerial robotics course from physics to autonomy."
+}
